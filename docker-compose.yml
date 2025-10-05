@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./runs:/app/runs
+    command: ["python", "src/api.py"]
+
+  ui:
+    build: .
+    ports:
+      - "7870:7870"
+    depends_on:
+      - api
+    environment:
+      - BASE_URL=http://api:8001
+    command: ["python", "ui.py"]

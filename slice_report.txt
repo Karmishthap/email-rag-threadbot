@@ -1,0 +1,22 @@
+
+EMAIL DATASET SLICE REPORT
+==========================
+
+Source file: emails.csv
+
+Selection method:
+- Slice of first 300 messages
+- Approximate threads (by subject): 167
+- No attachments in this dataset
+- Text size: 0.24 MB
+- Dates: 1999-12-10 → 2001-05-14
+
+Preprocessing:
+- Parsed raw email into metadata fields
+- Cleaned body text
+- Chunked body for indexing
+
+License:
+- Derived from original dataset under same license. For research use only.
+
+Generated: 2025-10-04 16:14:59
